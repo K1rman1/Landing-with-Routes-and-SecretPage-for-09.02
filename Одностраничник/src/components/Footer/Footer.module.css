@@ -1,0 +1,36 @@
+.mainFooter {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footerNav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.footerNav li {
+    margin: 0 15px;
+}
+
+.footerLink {
+    background: none;
+    border: none;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+    cursor: pointer;
+    font-size: inherit;
+}
+
+.footerLink:hover {
+    color: #e74c3c;
+}
+
+.copyright {
+    color: white;
+}
